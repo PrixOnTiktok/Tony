@@ -8,6 +8,36 @@ Pulled with vidIQ on 2026-12-04.
 
 ---
 
+## Main question and thesis of each video
+
+### Shorts / Reels
+
+| # | Anime | Main question | Thesis (his answer) |
+|---|---|---|---|
+| 1 | Frieren | Why did Himmel never tell Frieren he loved her? | Saying it would make him one more loss for her to grieve over thousands of years, so the silence itself was his way of loving her. The statues were so she wouldn't feel alone later. |
+| 2 | Takopi's Original Sin | How does the show make you feel bad for the worst bully you've ever seen? | Everything Marina did to Shizuka was done to her first: her parents' affair and her mom's abuse. That doesn't make it right, but it makes it understandable, and the show hides that context until you've already made up your mind about her. |
+| 3 | Demon Slayer | Why does the predictable "flashback means he's about to die" trope still work every time? | The flashback turns a "cool" character (Rengoku) and a hated villain (Akaza) into people you understand. Both are obsessed with strength for opposite reasons, so losing them actually hurts. |
+| 4 | Darling in the Franxx | Was Kokoro wrong to break her promise to Futoshi? | No. The promise was put on her in front of the whole squad, and Futoshi loved an idealized version of her. She left the person who loved the idea of her for the person who needed the real her (Mitsuru). |
+| 5 | Takopi's Original Sin | Is Shizuka a cold-blooded mastermind? | No, and the truth is worse. She's an abandoned fourth grader whose only way to survive is getting someone stronger to make problems disappear. Nobody taught her empathy, so to her Marina's death was a problem going away, not a person dying. |
+| 6 | Vinland Saga | Did Thorfinn really make up for everyone he killed? | He never could, but redemption isn't about paying it back. It's about real change at the core, and taking 100 punches without hitting back proves he changed. |
+| 7 | General | Why do anime characters feel more real than live-action ones? | There's no actor's face or offscreen life behind them, and when they die they're gone forever. So the drawn character feels more real than the actor does, and their deaths hit harder. |
+| 8 | Attack on Titan | Did Eren really have a choice? | He chased freedom his whole life and ended up chained to a future he was writing himself. He was partly selfless and partly wanted to do it, and that question you can't settle is what makes him unforgettable. |
+| 9 | Code Geass | Was Lelouch a hero, or a villain wearing a hero's mask? | A hero wearing a villain's mask. He made himself the world's common enemy and died for it in the Zero Requiem, but he still shed all that blood. |
+| 10 | Darling in the Franxx | Does Ichigo deserve the hate? | No. These kids were never taught about emotions or love. Her kiss was a kid's mistake, and she grew past it by flying Hiro to Zero Two herself. |
+| 11 | List (joke) | "Feel-good anime with happy endings" | Satire with no real thesis. He lists the most devastating anime there are (AoT, Edgerunners, Clannad, Franxx, Berserk…) and describes them as wholesome. |
+| 12 | Cyberpunk: Edgerunners | What's the point of David's life? | He never had a dream of his own. He carried out other people's (his mom's, Maine's, Lucy's), and the only way he got to feel like he "made it" was by losing himself. Whether it was worth it is left open. |
+
+### Long-form videos
+
+| Video | Main question | Thesis (his answer) |
+|---|---|---|
+| The Anime That Steals Your Villain (Takopi) | Why did your opinion of every character flip so much in only six episodes? | The show controls where you start, when you get context, and what kind of context you get. For Marina you see the act first and the reason later, so your hate wears off. For Shizuka you get the context first and the acts later, so your pity wears off. Azuma's reasons come early, so you never blame him. It all works because they're kids. The real lesson is to ask "what happened to them?", and what finally fixes things is a conversation, not a gadget. |
+| The Difference Between Great and Unforgettable | What makes a character impossible to forget? | Four things, shown through David, Lelouch, Eren and Thorfinn: (1) they live for someone else's desire, (2) what makes them great is what breaks them, (3) they pay a real price with who they are, and (4) they leave you with a question you can't answer. |
+| The Most Disturbing Utopia in Anime (Franxx) | Why is a world with no pain, no suffering and no death so disturbing? | Without pain, happiness costs nothing, so it's worth nothing. The adults got rid of everything bad and ended up with nothing. The kids got all of the bad and ended up with everything. |
+| Why Clannad Had To Take Everything From Tomoya | Was Clannad's miracle ending cheap? | No, it was earned. It was foreshadowed from episode 1 (the Other World, the lights, the side arcs that look like filler). The pain made Tomoya into the man who could choose Nagisa anyway, which answers the question from the very first scene: "can you still love this place anyway?" |
+
+---
+
 ## Part 1: Shorts / Reels (newest first)
 
 Views: IG = Instagram plays, YT = YouTube Short views, at the time this was pulled.
